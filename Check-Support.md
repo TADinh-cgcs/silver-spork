@@ -175,8 +175,7 @@ permalink: /check-support
   <div class="support-card">
 
     <div class="support-header">
-      <h2>Mission Trip Support</h2>
-      <p>Check how much financial support you have received.</p>
+      <h2>Mission Trip Remaining Balance</h2>
     </div>
 
     <div class="support-body">
@@ -219,7 +218,7 @@ permalink: /check-support
       </div>
 
       <div class="support-footer">
-        Enter your Student ID to view your current support amount.
+        Have questions? Feel free to reach out to us at cgcs@sebts.edu..
       </div>
 
     </div>
