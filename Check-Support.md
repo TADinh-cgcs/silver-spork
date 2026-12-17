@@ -149,6 +149,16 @@ permalink: /check-support
   font-weight: 700;
 }
 
+.trip-updated {
+  margin-top: 14px !important;
+  padding-top: 10px;
+  border-top: 1px solid #e2e8f0;
+  color: #64748b !important;
+  font-size: 0.8rem !important;
+  font-weight: 400;
+  text-align: center;
+}
+
 @media (max-width: 600px) {
   .support-body {
     padding: 22px;
@@ -172,16 +182,15 @@ permalink: /check-support
     <div class="support-body">
 
   	<p class="support-description">
-    Enter your Student ID below to check the total financial
-    support received toward your mission trip.
+    Enter your 6-digit Student ID below to check the remaining balance toward your mission trip.
     The amount displayed reflects the most recently
-    recorded contributions.
+    recorded balances.
   	</p>
 
       <form id="supportForm">
 
         <label class="support-label" for="studentId">
-          Student ID
+          Student ID (6-digit, all numbers)
         </label>
 
         <input
@@ -277,6 +286,7 @@ permalink: /check-support
 
           const tripName = record.TripName;
           const amount = Number(record.RemainingBalance);
+          const lastUpdated = record.LastUpdated;
 
           if (!Number.isFinite(amount)) {
             return;
@@ -301,6 +311,14 @@ permalink: /check-support
           tripCard.appendChild(tripTitle);
           tripCard.appendChild(amountLabel);
           tripCard.appendChild(amountValue);
+          if (lastUpdated) {
+            const updatedText = document.createElement("p");
+            updatedText.className = "trip-updated";
+
+            updatedText.textContent = "Last Updated: " + lastUpdated;
+
+            tripCard.appendChild(updatedText);
+          }
 
           result.appendChild(tripCard);
         });
