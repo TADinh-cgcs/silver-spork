@@ -205,7 +205,7 @@ permalink: /check-support
           class="support-button"
           type="submit"
           id="supportButton">
-          Check Support Status
+          Check Remaining Balance
         </button>
 
       </form>
@@ -218,7 +218,7 @@ permalink: /check-support
       </div>
 
       <div class="support-footer">
-        Have questions? Feel free to reach out to us at cgcs@sebts.edu..
+        Have questions? Feel free to reach out to us at cgcs@sebts.edu.
       </div>
 
     </div>
