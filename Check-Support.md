@@ -181,7 +181,7 @@ permalink: /check-support
     <div class="support-body">
 
   	<p class="support-description">
-    Enter your 6-digit Student ID below to check the remaining balance toward your mission trip.
+    Enter your 6-digit Student ID below to check your remaining mission trip balance.
     The amount displayed reflects the most recently
     recorded balances.
   	</p>
@@ -189,7 +189,7 @@ permalink: /check-support
       <form id="supportForm">
 
         <label class="support-label" for="studentId">
-          Student ID (6-digit, all numbers)
+          Student ID (6 digits, numbers only)
         </label>
 
         <input
